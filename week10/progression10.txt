@@ -1,0 +1,6 @@
+loadQuotes()
+ทำหน้าที่เพื่อดึงข้อมูลจาก localStorage (ที่ browser เก็บไว้) ถ้าเคยมีการบันทึก quotes ไว้ก่อนหน้า (ค่าใน localStorage ไม่ว่าง) ใช้ JSON.parse() แปลงกลับมาเป็น array ของ object แล้วใส่ในตัวแปร quotes
+ถ้าไม่มีอะไรเลย (ยังไม่เคยบันทึก) ให้ quotes = [] เริ่มเป็น array ว่าง ๆ
+
+saveQuotes()
+ส่วนนี้ไว้ บันทึก quotes ลง localStorage เอา array quotes มาแปลงเป็น string ด้วย JSON.stringify() แล้วโยนลง localStorage ภายใต้ key "quotes" ถ้าเรามีการ เพิ่ม/แก้ไข/ลบ quote เสร็จ ต้องเรียก saveQuotes() เพื่ออัปเดตข้อมูลที่เก็บไว้

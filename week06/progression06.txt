@@ -1,0 +1,9 @@
+ข้อ 1 คือ การ CRUD สำหรับจัดการคำคม โดยสร้างตัวแปร quotes เก็บ empty array คำสั่ง: const quotes = []
+จากนั้นสร้าง function addQuote ที่รับพารามิเตอร์ quote object(มีข้อมูล id, content, author) และเพิ่มเข้าไปใน quotes array โดยเราจะให้ .push
+ต่อมาให้สร้าง function deleteQuote ที่รับพารามิเตอร์ id จากนั้นสร้างตัวแปร index มาเพื่อ .findIndex ใน array quotes ที่มี id ตรงกัน จากนั้น ถ้า index ไม่ใช่ -1(ไม่มีอยู่) ให้ .splice index นั้นออกมาจาก array quotes
+ต่อมาให้สร้าง function updateQuote ที่รับพารามิเตอร์ id, updatedQuote เริ่มจากสร้างตัวแปร quote ที่ให้ quotes.find ที่มี id ตรงกัน ถ้าค่าตัวแปร quote(ค่าที่หามาได้จาก .find) ค่าใน content ไม่ใช่ undefined ให้ update quote.content และถ้าค่าใน author ไม่ใช่ undefined ให้ทำการ update quote.author
+สุดท้ายให้สร้าง function getAllQuotes ที่ returm ค่าใน array quotes
+
+ข้อ 2 ให้สร้าง function multiplier ที่รับพารามิเตอร์ a จากนั้นให้ return innerFunction ที่รับพารามิเตอร์ b ที่ให้ ทั้งสองฟังก์ชั่นนี้ นำพารามิเตอร์ a และ b มาคูณกัน ฟังก์ชันเหล่านี้ return ออกมาเก็บค่า a ไว้เสมอ (closure) ทำให้ innerFunction สามารถเข้าถึง multiplier(a) แม้ function multiplier จะทำงานจบไปแล้ว
+
+ข้อ 3 ให้สร้าง function createCounter ที่รับพารามิเตอร์ start จากนั้นให้สร้างตัวแปร count ที่รับค่าพารามิเตอร์ start จากนั้นให้สร้าง function countPlus ที่ returm ++count จากนั้น return countPlus ทำให้สามารถนับเลขต่อจากค่าที่กำหนดในพารามิเตอร์ start ได้ มีการทำงานคล้ายข้อที่แล้ว ที่เก็บค่าพารามิเตอร์ start และนำมาทำต่อใน countPlus แม้ function createCounter จะทำงานจบไปแล้ว และเนื่องจากตัวแปร count = start(พารามิเตอร์) ที่มีการสร้างไว้ก่อนทำเริ่มฟังก์ชั่น countPlus ทำให้ตัวแปร count เก็บค่าก่อนหน้าไว้ด้วย

@@ -1,0 +1,13 @@
+week07
+
+ข้อที่ 1 ให้โชว์ชื่อผลไม้ทั้งหมดที่อยู่ใน ul id='fruits'
+เริ่มจาก ประกาศตัวแปร ul ให้เข้าถึง id='fruits' โดยใช้คำสั่ง document.getElementById จากนั้นประกาศตัวแปร allItems เพื่อเข้าถึงตัวแปรด้านใน ul(เป็น children ของ ul) โดยใช้คำสั่ง ul.children และเพื่อจะให้โชว์ชื่อผลไม้ออกมาทั้งหมด เราจะต้องเปลี่ยน allItems ที่เป็นภาษา HTML ให้เป็น array ก่อน ใช้คำสั่ง Array.from(...) จากนั้นค่อยวนลูปแสดงชื่อผลไม้ออกมาโดยใช้คำสั่ง .forEach((...) => { console.log(item.textContent) })
+
+ข้อที่ 2 ให้เข้าถึง div ที่มี id='info' และสร้าง Element p เข้าไปเป็นลูกของ div จากนั้นให้กำหนดข้อความ "Hello DOM" และทำให้ข้อความเป็นสีฟ้า
+เริ่มแรกให้ประกาศตัวแปร div เพื่อเข้าถึง id='info' โดยใช้คำสั่ง document.getElementById จากนั้นประกาศตัวแปร p เพื่อสร้าง Element p โดยใช้คำสั่ง document.createElement("p") จากนั้นเราจะกำหนดข้อความให้ Element p โดยใช้  p.textContent = "Hello DOM" และทำให้ข้อความเป็นสีฟ้า โดย p.setAttribute("style", "color:blue") จากนั้นให้ย้าย Element p เข้าไปเป็นลูกของ Element div ด้วยคำสั่ง div.appendChild(p)
+
+ข้อที่ 3 ให้ตรวจสอบว่า document.body.nodeType ใช่  ELEMENT_NODE ไหม ถ้าใช่ให้แสดงข้อความว่า "Body is element"
+โดยเราจะใช้ if ในการตรวจสอบ และใช้คำสั่ง document.body.nodeType เพื่อเข้าถึง nodeType ของ document นั้น และเช็คโดยใช้ === Node.ELEMENT_NODE หรือไม่ จากนั้น console.log("Body is element") ออกมา
+
+ข้อที่ 4 ให้สร้าง Element ul ที่มี id='drink' มี <li> เครื่องดื่มเป็น Coffee, Tea, และ Milk โชว์ข้อความ "Tea"(ที่เป็นตัวกลาง), Coffee, Milk, parentElement ออกมาตามลำดับโดยใช้คำสั่ง reviousElementSibling(พี่), nextElementSibling(น้อง), และ parentElement(พ่อ)
+เริ่มจากประกาศตัวแปร drink ให้เข้าถึง id='drink' โดยใช้คำสั่ง document.getElementById จากนั้นประกาศตัวแปร allDrinks เพื่อเข้าถึงตัวแปรด้านใน drink(เป็น children ของ ul) โดยใช้คำสั่ง drink.children จากนั้นประกาศตัวแปร tea เพื่อที่จะเอาข้อความ "Tea"(ที่อยู่ใน <li>) โดยใช้คำสั่ง allDrinks[1] และ console.log ดังนี้ตามลำดับที่โจทย์ให้มา tea.textContent, tea.previousElementSibling.textContent, tea.nextElementSibling.textContent, tea.parentElement 

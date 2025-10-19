@@ -1,0 +1,4 @@
+ในส่วนของ self-practice09.js
+เริ่มต้นจาก ประกาศตัวแปร form เพื่อเข้าถึง <form> และ message เพื่อเอา <p> ไว้แสดงข้อความ feedback สร้างฟังก์ชัน showError(mes) เพื่อไว้โชว์ข้อความ error โดยให้ p แสดงข้อความที่รับมาและเปลี่ยนเป็นสีแดง จากนั้นเข้าถึงปุ่ม Create Account ด้วย querySelector('button') และผูก event click เข้ากับมัน โดย e.preventDefault() กันการ submit จริง ๆ
+จากนั้นดึงค่าจาก username, email, password, confirm-password โดยใช้ form.elements แล้ว trim() เพื่อตัดช่องว่าง
+และจำทำการเช็คเงื่อนไขว่าถ้า password !== confirmPassword → error "password and confirm do not match check again" ถ้า field ไหนขาดไป → error "missing some values, please try again!" ถ้าผ่านทั้งสอง → แสดง "your data complete" และเปลี่ยนเป็นสีเขียว

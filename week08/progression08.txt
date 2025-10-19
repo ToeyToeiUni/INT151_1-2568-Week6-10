@@ -1,0 +1,20 @@
+ในส่วนของ self-practice08.js
+ข้อ 1: ลบเมนู “Tuna Sandwich”
+เริ่มจากเข้าถึง <ul> ที่มี id="appetizer" โดยใช้ document.getElementById แล้วเปลี่ยน children ให้เป็น array จากนั้นวนลูปตรวจสอบ li.textContent.trim() ถ้าเจอ "Tuna Sandwich" ก็ใช้ removeChild(li) เพื่อลบออก
+
+ข้อ 2: เพิ่มเมนูใหม่ “Pumpkin Soup” หลัง “Cabbage Soup”
+เข้าถึง <ul id="soup"> เก็บไว้ในตัวแปร allSoup จากนั้นสร้าง <li> ใหม่ด้วย createElement ตั้งค่า textContent = "Pumpkin Soup" และใส่คลาส "vegan" สุดท้ายหาตัว "Cabbage Soup" (class="Cab") แล้วแทรก <li> ที่สร้างไว้ถัดจากมัน
+
+ข้อ 3: แก้ “Beef Soup” ให้เป็น “Pork Soup”
+วนลูปดู children ของ <ul id="soup"> ถ้าเจอข้อความ "Beef Soup" ก็แก้เป็น "Pork Soup"
+
+ข้อ 4: นับจำนวนเมนูที่เป็น vegan
+ใช้ querySelectorAll("#soup .vegan") ดึง <li> ทั้งหมดที่มีคลาส "vegan"
+
+ข้อ 5: เปลี่ยนสี <li> ทุกตัวที่มีคำว่า "Soup" ให้เป็นสีเขียว
+เข้าถึง children ของ <ul id="soup"> แล้วเช็กข้อความ ถ้าเจอ "soup" ก็เปลี่ยน style.color เป็น "green"
+
+ต่อมาส่วนของ ui.js (lesson2_dom-student)
+ให้ import ฟังก์ชัน CRUD (addQuote, deleteQuote, updateQuote, getAllQuotes) จาก quote.js จากนั้นเข้าถึง <div id="quote-list"> และเก็บในตัวแปร quoteList
+สร้างฟังก์ชัน renderQuotes() ที่เคลียร์ quoteList ก่อน และใช้ getAllQuotes() ดึงข้อมูลทั้งหมด จากนั้นค่อยวนลูปสร้าง <p> สำหรับแต่ละ quote ใส่ "content - author" แล้ว append เข้า quoteList
+ทดสอบเพิ่ม quote ด้วย addQuote() 2 อัน แล้วเรียก renderQuotes() เพื่อให้โชว์บนหน้าเว็บ
